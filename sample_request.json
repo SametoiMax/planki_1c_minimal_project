@@ -1,0 +1,11 @@
+{
+  "template_code": "pl_1",
+  "parameters": {
+    "A": 100,
+    "B": 200
+  },
+  "templates_dir": "templates",
+  "output_dir": "output",
+  "output_basename": "test_pl_1",
+  "make_dwg": false
+}

@@ -1,0 +1,121 @@
+{
+  "code": "pl_1",
+  "display_code": "Пл. 1",
+  "name": "Планка U-подібна",
+  "defaults": {
+    "profile_width": 3,
+    "dimension_offset": 22,
+    "text_height": 8
+  },
+  "profile": {
+    "type": "connected_path",
+    "elements": [
+      {
+        "type": "line",
+        "name": "left_vertical",
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          "A"
+        ]
+      },
+      {
+        "type": "line",
+        "name": "bottom_horizontal",
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          "B",
+          0
+        ]
+      },
+      {
+        "type": "line",
+        "name": "right_vertical",
+        "start": [
+          "B",
+          "A"
+        ],
+        "end": [
+          "B",
+          0
+        ]
+      }
+    ]
+  },
+  "hooks": [
+    {
+      "type": "hook",
+      "name": "left_top_hook",
+      "attach_to": "left_vertical",
+      "position": "end",
+      "length": 18,
+      "angle": 90,
+      "label": "Z1",
+      "label_anchor": "base",
+      "label_auto_place": true,
+      "label_min_clearance": 8,
+      "label_height": 8
+    },
+    {
+      "type": "hook",
+      "name": "right_top_hook",
+      "attach_to": "right_vertical",
+      "position": "start",
+      "length": 18,
+      "angle": 90,
+      "label": "Z2",
+      "label_anchor": "base",
+      "label_auto_place": true,
+      "label_min_clearance": 8,
+      "label_height": 8
+    }
+  ],
+  "dimensions": [
+    {
+      "type": "parallel_to_line",
+      "name": "dimension_A_left",
+      "param": "A",
+      "target": "left_vertical",
+      "offset": 22,
+      "side": "left",
+      "text_rotation": 90
+    },
+    {
+      "type": "parallel_to_line",
+      "name": "dimension_A_right",
+      "param": "A",
+      "target": "right_vertical",
+      "offset": 22,
+      "side": "left",
+      "text_rotation": 90
+    },
+    {
+      "type": "parallel_to_line",
+      "name": "dimension_B",
+      "param": "B",
+      "target": "bottom_horizontal",
+      "offset": 22,
+      "side": "right",
+      "text_rotation": 0
+    }
+  ],
+  "markers": [
+    {
+      "type": "thickness_triangle",
+      "name": "left_thickness_marker",
+      "target": "left_vertical",
+      "position": 0.5,
+      "side": "left",
+      "height": 12,
+      "depth": 10,
+      "offset": 0.5
+    }
+  ],
+  "angle_marks": []
+}
